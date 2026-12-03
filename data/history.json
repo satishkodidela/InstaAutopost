@@ -1510,5 +1510,14 @@
     "format": "carousel",
     "kind": null,
     "voiceover": null
+  },
+  {
+    "date": "2026-12-03",
+    "name": "French Onion Soup",
+    "category": "Side",
+    "area": "France",
+    "format": "carousel",
+    "kind": null,
+    "voiceover": null
   }
 ]
