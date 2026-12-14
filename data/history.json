@@ -1600,5 +1600,14 @@
     "format": "carousel",
     "kind": null,
     "voiceover": null
+  },
+  {
+    "date": "2026-12-14",
+    "name": "Pollo en pepitoria",
+    "category": "Chicken",
+    "area": "Spanish",
+    "format": "carousel",
+    "kind": null,
+    "voiceover": null
   }
 ]
