@@ -1654,5 +1654,14 @@
     "format": "carousel",
     "kind": null,
     "voiceover": null
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Spanish Tortilla",
+    "category": "Vegetarian",
+    "area": "Spanish",
+    "format": "carousel",
+    "kind": null,
+    "voiceover": null
   }
 ]
